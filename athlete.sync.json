@@ -1,0 +1,16 @@
+{
+  "slug": "LiuKJ",
+  "name": "刘康琎",
+  "englishName": "LiuKJ",
+  "wcaId": "2025LIUK05",
+  "ccsId": null,
+  "ccaId": "17158",
+  "oneId": "15218",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json",
+  "excludeFromHub": true
+}
