@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:11:25.766Z",
+  "checkedAt": "2026-12-19T13:56:21.815Z",
   "profile": {
     "name": "刘康琎",
     "englishName": "LiuKJ",
@@ -11,6 +11,56 @@
     "wcaProfile": "https://www.worldcubeassociation.org/persons/2025LIUK05"
   },
   "records": [
+    {
+      "id": "one-1832-41-r2",
+      "source": "线上赛",
+      "platform": "One魔方",
+      "competition": "2026One智能魔方线上月赛——射手星座场（SmartPlayer）",
+      "city": "线上赛",
+      "country": "CN",
+      "date": "2026-12-19",
+      "event": "smart333",
+      "eventName": "智能三阶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        1151,
+        1098,
+        1154,
+        1384,
+        1183
+      ],
+      "best": 1098,
+      "average": 1163,
+      "position": null,
+      "medals": [],
+      "official": "https://ss.sxmfxh.com/#/comp?id=1832"
+    },
+    {
+      "id": "one-1832-41-r1",
+      "source": "线上赛",
+      "platform": "One魔方",
+      "competition": "2026One智能魔方线上月赛——射手星座场（SmartPlayer）",
+      "city": "线上赛",
+      "country": "CN",
+      "date": "2026-12-19",
+      "event": "smart333",
+      "eventName": "智能三阶",
+      "round": "初赛",
+      "format": "Ao5",
+      "attempts": [
+        1415,
+        1020,
+        1014,
+        1327,
+        1228
+      ],
+      "best": 1014,
+      "average": 1192,
+      "position": null,
+      "medals": [],
+      "official": "https://ss.sxmfxh.com/#/comp?id=1832"
+    },
     {
       "id": "wca-8761703",
       "source": "WCA",
@@ -5194,6 +5244,25 @@
     "status": "published",
     "competitions": [
       {
+        "id": "1832",
+        "name": "2026One智能魔方线上月赛——射手星座场（SmartPlayer）",
+        "date": "2026-12-18",
+        "source": "线上赛",
+        "finalized": false,
+        "compMeta": {
+          "c_id": 1832,
+          "c_name": "2026One智能魔方线上月赛——射手星座场（SmartPlayer）",
+          "c_date": "2026-12-18",
+          "c_type": 1,
+          "province": "线上",
+          "city": "线上",
+          "event_round": "41-2,42-1,90-1",
+          "event_formart": "41-1,42-1,90-5",
+          "info_text": "<h3 style=\"text-align: center;\"><span style=\"color: rgb(146, 84, 222);\">星座主题 ✿ 特色线上赛</span></h3><p><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(211, 173, 247);\"><strong>一月一度，等你来赛</strong></span></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(211, 173, 247);\"><strong>“创造属于自己的荣誉”</strong></span></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(211, 173, 247);\"><u>. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</u></span></p><p style=\"text-align: ce"
+        },
+        "podiumHits": []
+      },
+      {
         "id": "1633",
         "name": "第三届中匈青少年国际魔方公开赛南昌站",
         "date": "2026-06-20",
@@ -5892,7 +5961,7 @@
         "podiumHits": []
       }
     ],
-    "message": "已自动同步 36 场共 96 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
+    "message": "已自动同步 37 场共 98 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
   "notices": []
 }
