@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-25T14:10:48.854Z",
+  "checkedAt": "2026-12-26T13:59:03.169Z",
   "profile": {
     "name": "刘康琎",
     "englishName": "LiuKJ",
@@ -5102,7 +5102,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "131",
@@ -5248,7 +5248,7 @@
         "name": "2026One智能魔方线上月赛——射手星座场（SmartPlayer）",
         "date": "2026-12-18",
         "source": "线上赛",
-        "finalized": false,
+        "finalized": true,
         "compMeta": {
           "c_id": 1832,
           "c_name": "2026One智能魔方线上月赛——射手星座场（SmartPlayer）",
