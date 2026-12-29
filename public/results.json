@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-28T14:24:30.618Z",
+  "checkedAt": "2026-12-29T20:53:05.117Z",
   "profile": {
     "name": "刘康琎",
     "englishName": "LiuKJ",
@@ -5102,7 +5102,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "131",
